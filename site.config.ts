@@ -28,12 +28,6 @@ export default defineSiteConfig({
       color: '#12B7F5',
     },
     {
-      name: 'QQ 群',
-      link: 'https://qm.qq.com/cgi-bin/qm/qr?k=JZCUQmZXUfkkOZI26nmGd5euc45NUIxQ&jump_from=webapi&authKey=OscGZ0B3mzzLeiow0PCxk2ItKVKRwLMrWiWSGGhEcy7w0JjBrUrNu4D+wvcq5IhA',
-      icon: 'i-ri-qq-line',
-      color: '#23c21eff',
-    },
-    {
       name: 'GitHub',
       link: 'https://github.com/Chengzi600',
       icon: 'i-ri-github-line',
